@@ -211065,7 +211065,7 @@
       "comment_source": "admin",
       "comments_scanned": 1,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     },
     {
@@ -213294,5 +213294,5 @@
     "quiz": 4539,
     "visual": 24
   },
-  "updated_at": "2026-11-28T21:06:40.512624+03:30"
+  "updated_at": "2026-11-29T03:13:05.214932+03:30"
 }
