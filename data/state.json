@@ -212729,7 +212729,7 @@
       "comment_source": "admin",
       "comments_scanned": 5,
       "debug": "",
-      "status": "pending"
+      "status": "final"
     },
     {
       "source": "quiz",
@@ -213706,5 +213706,5 @@
     "quiz": 4543,
     "visual": 24
   },
-  "updated_at": "2026-11-29T21:25:19.924739+03:30"
+  "updated_at": "2026-11-30T03:52:17.941153+03:30"
 }
