@@ -1,6 +1,6 @@
 {
   "total_quiz": 1841,
-  "total_visual": 5,
+  "total_visual": 6,
   "quiz_no_answer": [
     327,
     2111
@@ -743,10 +743,10 @@
   ],
   "quiz_explanation_admin": 1017,
   "quiz_explanation_first_person": 221,
-  "visual_explanation_admin": 5,
+  "visual_explanation_admin": 6,
   "visual_explanation_first_person": 0,
   "admin_diag": {
-    "admin": 1022,
+    "admin": 1023,
     "no_comments": 3,
     "first_person": 221,
     "no_admin_found": 600
@@ -1330,7 +1330,7 @@
     "2026-11-27": {
       "label": "۱۴۰۵/۰۹/۰۶ تا ۱۴۰۵/۰۹/۱۳",
       "quiz": 4,
-      "visual": 1
+      "visual": 2
     }
   }
 }
