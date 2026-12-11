@@ -217730,7 +217730,7 @@
       "comment_source": "admin",
       "comments_scanned": 2,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     },
     {
@@ -218000,7 +218000,7 @@
       "comment_source": "admin",
       "comments_scanned": 1,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     }
   ],
@@ -218008,5 +218008,5 @@
     "quiz": 4574,
     "visual": 31
   },
-  "updated_at": "2026-12-11T14:01:02.752726+03:30"
+  "updated_at": "2026-12-12T03:08:32.126781+03:30"
 }
