@@ -221613,7 +221613,7 @@
       "comment_source": "admin",
       "comments_scanned": 2,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     },
     {
@@ -222069,7 +222069,7 @@
       "comment_source": "admin",
       "comments_scanned": 7,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     },
     {
@@ -222814,5 +222814,5 @@
     "quiz": 4606,
     "visual": 41
   },
-  "updated_at": "2026-12-17T23:16:11.729956+03:30"
+  "updated_at": "2026-12-18T03:15:42.931294+03:30"
 }
