@@ -222536,7 +222536,7 @@
       "comment_source": "admin",
       "comments_scanned": 2,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     },
     {
@@ -222806,7 +222806,7 @@
       "comment_source": "admin",
       "comments_scanned": 1,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     },
     {
@@ -223651,5 +223651,5 @@
     "quiz": 4606,
     "visual": 45
   },
-  "updated_at": "2026-12-18T21:14:10.324526+03:30"
+  "updated_at": "2026-12-19T01:34:04.190057+03:30"
 }
