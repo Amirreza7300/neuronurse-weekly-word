@@ -224462,11 +224462,49 @@
       "debug": "",
       "status": "pending",
       "image_path": null
+    },
+    {
+      "source": "visual",
+      "kind": "visual",
+      "channel_msg_id": 50,
+      "date": "2026-12-20",
+      "time_tehran": "01:22",
+      "week_key": "2026-12-18",
+      "message_ids": [
+        50
+      ],
+      "hashtags": [
+        "#حافظه_تصویری"
+      ],
+      "caption": "#حافظه_تصویری، #داخلی، #اعصاب، #تشنج",
+      "caption_segments": [
+        {
+          "t": "#حافظه_تصویری، #داخلی، #اعصاب، #تشنج",
+          "b": false,
+          "i": false,
+          "u": false,
+          "s": false,
+          "url": null
+        }
+      ],
+      "image_path": "out/images/p50.jpg",
+      "images": [
+        "out/images/p50.jpg"
+      ],
+      "notes": [],
+      "explanation_items": [],
+      "explanation_from_admin": true,
+      "admin_diag": "no_replies",
+      "comment_source": "none",
+      "comments_scanned": 0,
+      "debug": "",
+      "status": "pending",
+      "last_recheck_at": "2026-12-20T03:24:02.602953+03:30"
     }
   ],
   "last_seen": {
     "quiz": 4614,
-    "visual": 45
+    "visual": 50
   },
-  "updated_at": "2026-12-19T22:38:14.827466+03:30"
+  "updated_at": "2026-12-20T03:24:02.733670+03:30"
 }
