@@ -223644,7 +223644,7 @@
       "comment_source": "admin",
       "comments_scanned": 3,
       "debug": "",
-      "status": "pending"
+      "status": "final"
     },
     {
       "source": "quiz",
@@ -226035,5 +226035,5 @@
     "quiz": 4619,
     "visual": 50
   },
-  "updated_at": "2026-12-20T22:51:59.535438+03:30"
+  "updated_at": "2026-12-21T03:56:03.872872+03:30"
 }
