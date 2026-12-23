@@ -225367,7 +225367,7 @@
       "comment_source": "admin",
       "comments_scanned": 4,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "last_recheck_at": "2026-12-20T15:56:40.172175+03:30"
     },
     {
@@ -225653,7 +225653,7 @@
       "comment_source": "admin",
       "comments_scanned": 2,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     },
     {
@@ -226027,7 +226027,7 @@
       "comment_source": "admin",
       "comments_scanned": 1,
       "debug": "",
-      "status": "pending",
+      "status": "final",
       "image_path": null
     }
   ],
@@ -226035,5 +226035,5 @@
     "quiz": 4619,
     "visual": 50
   },
-  "updated_at": "2026-12-22T22:53:51.165889+03:30"
+  "updated_at": "2026-12-23T04:57:17.078593+03:30"
 }
