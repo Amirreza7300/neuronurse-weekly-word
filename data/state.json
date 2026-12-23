@@ -226029,11 +226029,1144 @@
       "debug": "",
       "status": "final",
       "image_path": null
+    },
+    {
+      "source": "visual",
+      "kind": "visual",
+      "channel_msg_id": 58,
+      "date": "2026-12-23",
+      "time_tehran": "16:53",
+      "week_key": "2026-12-18",
+      "message_ids": [
+        58
+      ],
+      "hashtags": [
+        "#حافظه_تصویری"
+      ],
+      "caption": "#حافظه_تصویری، #کودکان، #تنفس، #کروپ",
+      "caption_segments": [
+        {
+          "t": "#حافظه_تصویری، #کودکان، #تنفس، #کروپ",
+          "b": false,
+          "i": false,
+          "u": false,
+          "s": false,
+          "url": null
+        }
+      ],
+      "image_path": "out/images/p58.jpg",
+      "images": [
+        "out/images/p58.jpg"
+      ],
+      "notes": [],
+      "explanation_items": [
+        {
+          "type": "text",
+          "segments": [
+            {
+              "t": "✴️ حافظه‌ی تصویری کروپ، اپی‌گلوتیت (کودکان، تنفس)\n\nدو بیماری، دو نوع انسداد راه هوایی؛ اما با دو چهره‌ی متفاوت!\nسمت چپ: Croup | سمت راست: Acute Epiglottitis\nایده‌ی اصلی این تصویر اینه که با یک نگاه، تفاوت این دو بیماری رو به خاطر بسپرید: کروپ معمولاً با سرفه‌ی پارس‌مانند و گرفتگی صدا شناخته میشه؛ اپی‌گلوتیت با دیسترس تنفسی شدید، آب‌ریزش دهان و وضعیت تریپاد‌.\nبریم تک تک رمز‌ها رو با هم تحلیل کنیم: \n\n",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "1. سمت چپ تصویر؛ کروپ (Croup)",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 🐕",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "سگ پارس‌کننده؛ Barking cough",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز --> ",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "مهم‌ترین رمز کروپ همینه!\nکودک مبتلا به کروپ سرفه‌ای خشک و خشن داره که صدای اون شبیه پارس سگ هست؛ به همین دلیل بهش میگیم:\nBarking cough= سرفه‌ی پارس‌مانند\nاین سرفه معمولاً همراه با گرفتگی صدا و استریدور دَمی دیده میشه.\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 🌙 ماه و آسمان تاریک؛ Worse at night",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " ماه و فضای شبانه یادآور این نکته هستن که علائم کروپ معمولاً شب‌ها تشدید میشن.\nممکنه کودکی که روز حال نسبتاً خوبی داشته، نیمه‌شب با سرفه‌ی پارس‌مانند و استریدور از خواب بیدار بشه.\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 🦠 ویروس پاراآنفلوانزا؛ Parainfluenza",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " ویروس بنفش و شیطانی کنار حنجره قرار گرفته تا عامل شایع کروپ رو نشون بده.\nشایع‌ترین عامل کروپ، ویروس Parainfluenza هست.\nاین ویروس باعث التهاب و ادم ناحیه‌ی زیر گلوت میشه.\nدر نتیجه، قطر راه هوایی فوقانی کاهش پیدا می‌کنه.\n🔺️ ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "نکته‌ی مهم",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": محل اصلی ادم در کروپ، ناحیه‌ی Subglottic یا زیر تارهای صوتی هست؛ نه خود اپی‌گلوت. چون اگر خودِ اپی‌گلوت باشه، دیگه تبدیل به اپی‌گلوتیتِ حاد میشه. اینا چون به هم نزدیکن، همراه با هم اوردمش.\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 🔴 تصویر حنجره‌ی متورم؛ Subglottic edema",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " تصویر دایره‌ای حنجره، تنگ‌شدن مسیر عبور هوا رو نشون میده.\nدر کودکان، چون قطر راه هوایی از ابتدا کوچیک‌تره، حتی مقدار نسبتاً کمی ادم می‌تونه مقاومت راه هوایی رو به‌شدت افزایش بده.\nنتیجه؟ همون علائم کروپ \n• سرفه‌ی پارس‌مانند\n• گرفتگی صدا (Hoarseness)\n• استریدور دَمی (Inspiratory stridor)\n• افزایش کار تنفسی در موارد شدید\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر -->⚡ جرقه‌های اطراف دهان؛ Hoarseness",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " جرقه‌های صوتی که از دهان کودک خارج میشن، نشانه‌ی گرفتگی صدا هستن.\nیادتون باشه این جرقه‌ها ترشح نیستن؛ فقط می‌خوان تغییر کیفیت صدا رو نشون بدن.\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> ☁️ ابر مهربان؛ درمان کروپ",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " ابر درمانگر، مهم‌ترین قسمت درمانی تصویر هست.\nدو دست ابر، دو درمان مهم رو نشون میدن:\n\n",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "1. دگزامتازون (Dexamethasone)",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\nروی ویال نوشته شده:\n0.6 mg/kg\nدگزامتازون یک کورتیکواستروئید هست که با کاهش التهاب و ادم راه هوایی، شدت علائم کروپ رو کم می‌کنه.\nمی‌تونه در کروپ با شدت‌های مختلف استفاده بشه؛ مسیر تجویز بر اساس شرایط کودک انتخاب میشه.\n\n",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "2. اپی‌نفرین نبولایز شده (Nebulized Epinephrine)",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\nعلامت EP روی ویال، مخفف Epinephrine هست.\nاپی‌نفرین با اثر آلفاآدرنرژیک باعث انقباض عروق مخاطی میشه و ادم راه هوایی رو به‌طور موقت کاهش میده.\nاثرش سریع شروع میشه، اما موقتیه؛ بنابراین کودک باید بعد از دریافت دارو تحت نظر بمونه تا برگشت علائم احتمالی بررسی بشه.\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر -->🥇🥈 دستبندهای ابر؛ ترتیب اهمیت درمان",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز --",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "> دستبند طلایی شماره‌ی 1 روی دست ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "دگزامتازون",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": یادآور جایگاه اصلی کورتیکواستروئید در درمان کروپ.\nدستبند نقره‌ای شماره‌ی 2 روی دست ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "اپی‌نفرین",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": یادآور درمان کمکی سریع برای موارد متوسط تا شدید.\n🔺️ دقت کنید که این شماره‌ها به معنی جایگزین‌بودن یا تأخیر در درمان نیستن؛ در کروپ متوسط و شدید، ممکنه هر دو دارو لازم باشن.",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "segments": [
+            {
+              "t": "2. سمت راست تصویر؛ اپی‌گلوتیت حاد (Acute Epiglottitis)",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n🚨 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "اورژانس راه‌هوایی!",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n• اینجا دیگه با یک وضعیت جدی‌تر روبه‌رو هستیم. اپی‌گلوتیت یک اورژانس راه هوایی محسوب میشه و انسداد می‌تونه به‌سرعت پیشرفت کنه. بریم رمزهاشو تحلیل کنیم ببینیم چی به چیه:\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 🦠 باکتری Hib؛ عامل کلاسیک",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " موجود بنفش با نوشته‌ی Hib، یادآور باکتری زیر هست:\nHaemophilus influenzae type b\nاین باکتری عامل کلاسیک اپی‌گلوتیت هست؛ البته با واکسیناسیون گسترده، شیوعش کاهش پیدا کرده و عوامل میکروبی دیگری هم می‌تونن باعث بیماری بشن.\nدر این بیماری، اپی‌گلوت دچار التهاب و ادم شدید میشه و ممکنه ورودی حنجره رو مسدود کنه.\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 🔴 تصویر دایره‌ای حنجره؛ Swollen Epiglottis",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " در تصویر سمت راست، اپی‌گلوت متورم و قرمز شده.\nاین قسمت رو با تصویر کروپ مقایسه کنید:\n• در کروپ --> ادمِ زیر گلوت (ساب‌گلوت)  \n• در اپی‌گلوتیت --> ادمِ بالای گلوت (اپی‌گلوت)\n• در کروپ --> سرفه‌ی پارس‌مانند \n• در اپی‌گلوتیت --> معمولاً بدون سرفه‌ی پارس‌مانند\n• در کروپ --> گرفتگی صدا\n• در اپی‌گلوتیت --> صدای خفه یا Hot potato voice\n• در کروم --> شروع معمولاً تدریجی‌تر \n• در اپی‌گلوتیت --> می‌تونه خیی سریع و شدید پیشرفت کنه\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 👍 انگشت شست متورم؛ Thumb Sign",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز --> ",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "دایره‌ی کنار کودک، انگشت شست متورم رو نشون میده.\nاین یک رمز تصویری برای Thumb Sign هست؛ اما یک نکته‌ی علمی مهم داره:\nعلامت Thumb Sign در واقع علامتی در رادیوگرافی لترال گردن هست که به دلیل بزرگ و متورم‌شدن اپی‌گلوت، سایه‌ای شبیه انگشت شست ایجاد می‌کنه.\n🔺️ پس دقت کنید که خود انگشت شست بیمار متورم نمیشه؛ این فقط یک تشبیه تصویری برای به‌خاطر سپردن یافته‌ی رادیولوژیکه. \n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 😰 چهره‌ی مضطرب کودک؛ Toxic appearance",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " ظاهر بدحال، اضطراب و دیسترس تنفسی کودک یادآور وضعیت خطرناک بیماری هست.\nیافته‌های کلاسیک اپی‌گلوتیت عبارت‌اند از:\n• تب بالا (High fever)\n• دیسفاژی (Dysphagia)\n• آبریزش دهان (Drooling)\n• صدای خفه (Muffled voice)\n• استریدور\n• وضعیت تریپاد\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر -->🪑 وضعیت تریپاد؛ Tripod Position",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " کودک روی صندلی نشسته و به جلو خم شده.\nاین وضعیت به کودک کمک می‌کنه راه هوایی رو تا حد ممکن باز نگه داره و تنفس براش راحت‌تر بشه.\n🔺️ ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "نکته‌ی مهم",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": هرگز کودک رو مجبور نکنید به پشت بخوابه؛ اجازه بدید وضعیت راحت خودش رو حفظ کنه.\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 👨‍👩‍👦 حضور پدر و مادر؛ Keep the child calm",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " حضور والدین کنار کودک فقط جنبه‌ی عاطفی نداره؛ یک مداخله‌ی مهم پرستاریه.\nگریه، ترس و بی‌قراری می‌تونن دیسترس تنفسی رو تشدید کنن.\nپس:\n• کودک رو آرام نگه داریم.\n• اجازه بدید کنار والدینش بمونه.\n• از اقدامات غیرضروری و تحریک‌کننده خودداری کنید\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 👩‍⚕️ پرستار و تجهیزات راه هوایی؛ Prepare for airway",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "management",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " پرستار در حال آماده‌سازی تجهیزات مدیریت راه هوایی و تماس با تیم تخصصی هست.\nدر اپی‌گلوتیت، باید برای احتمال لوله‌گذاری تراشه آماده بود.\nتیم ممکنه شامل متخصص بیهوشی، ENT و افراد باتجربه در مدیریت راه هوایی کودکان باشه. پس زنگ بزنید!!\n🔺️ ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "نکته‌ی بسیار مهم",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": در صورت احتمال انسداد راه هوایی، نباید برای انجام اقدامات تشخیصی غیرضروری، تأمین راه هوایی رو به تأخیر انداخت.\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر -->🍦 بستنی با علامت ممنوعیت؛ Do NOT examine the throat",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز -->",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " این یکی از مهم‌ترین رمزهای تصویر هست!\nچوب بستنی یادآور Tongue Depressor یا آبسلانگ هست و علامت ممنوعیت یعنی:\n در کودک مشکوک به اپی‌گلوتیت، حلق رو با آبسلانگ معاینه نکن!\nچرا؟\nچون تحریک حلق می‌تونه باعث اسپاسم، بی‌قراری و انسداد کامل راه هوایی بشه.\nبنابراین:\n• از فشار دادن زبان با آبسلانگ خودداری کنید.\n• حلق رو به‌صورت روتین و تحریک‌کننده معاینه نکن.گید.\n• کودک رو آرام نگه دارید و برای مدیریت راه هوایی آماده باشید\n\n🖼 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "رمز در تصویر --> 💊 آنتی‌بیوتیک‌ها؛ Ceftriaxone",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n💡 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تحلیل رمز --> ",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "آنتی‌بیوتیک‌های تزریقی مثل Ceftriaxone یا Cefotaxime برای درمان عفونت باکتریایی استفاده میشن.\n\n🔺️ ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "اما ترتیب اولویت رو فراموش نکنید",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ":\nاولویت فوری، حفظ و تأمین راه هواییه؛ آنتی‌بیوتیک درمان عفونته، نه جایگزین مدیریت راه هوایی.",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "segments": [
+            {
+              "t": "🩵 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "جمع‌بندی حافظه‌ی تصویری",
+              "b": true,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " | ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "مقایسه‌ی کروپ و اپی‌گلوتیت حاد ",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "1. ",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "کروپ (Croup)",
+              "b": true,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "عامل کلاسیک",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": Parainfluenza\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "محل ادم",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": زیر گلوت (Subglottic)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "سرفه",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": پارس‌مانند (Barking cough)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تغییر صدا",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": گرفتگی صدا (Hoarseness)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "آبریزش دهان",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": معمولاً ندارد\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "وضعیت بدن",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": متغیر\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "درمان دارویی اصلی",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": دگزامتازون (Dexamethasone)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "درمان سریع کمکی",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": اپی‌نفرین نبولایز شده (Nebulized epinephrine)\n\n2. ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "اپی‌گلوتیت (Epiglottitis)",
+              "b": true,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "عامل کلاسیک",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": Hib\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "محل ادم",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": اپی‌گلوت (Epiglottis)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "سرفه",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": معمولاً بدون سرفه‌ی پارس‌مانند\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تغییر صدا",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": صدای خفه (Muffled voice)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "آبریزش دهان",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": شایع (Drooling)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "وضعیت بدن",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": تریپاد (Tripod position)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "درمان دارویی اصلی",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": آنتی‌بیوتیک وریدی (IV antibiotics)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "درمان فوری و حیاتی",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": تأمین و حفظ راه هوایی (Airway management)\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "اقدام ممنوع",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": معاینه‌ی تحریک‌کننده‌ی حلق با آبسلانگ (Tongue depressor)",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            }
+          ]
+        }
+      ],
+      "explanation_from_admin": true,
+      "admin_diag": "admin",
+      "comment_source": "admin",
+      "comments_scanned": 3,
+      "debug": "",
+      "status": "pending"
     }
   ],
   "last_seen": {
     "quiz": 4619,
-    "visual": 50
+    "visual": 58
   },
-  "updated_at": "2026-12-23T13:43:27.776287+03:30"
+  "updated_at": "2026-12-23T22:33:09.878006+03:30"
 }
