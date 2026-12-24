@@ -227162,11 +227162,62 @@
       "comments_scanned": 3,
       "debug": "",
       "status": "pending"
+    },
+    {
+      "source": "visual",
+      "kind": "visual",
+      "channel_msg_id": 62,
+      "date": "2026-12-24",
+      "time_tehran": "10:20",
+      "week_key": "2026-12-18",
+      "message_ids": [
+        62
+      ],
+      "hashtags": [
+        "#پمفلت_آموزشی"
+      ],
+      "caption": "#پمفلت_آموزشی، #روان، #اختلال_اضطرابی",
+      "caption_segments": [
+        {
+          "t": "#پمفلت_آموزشی، #روان، #اختلال_اضطرابی",
+          "b": false,
+          "i": false,
+          "u": false,
+          "s": false,
+          "url": null
+        }
+      ],
+      "image_path": "out/images/p62.jpg",
+      "images": [
+        "out/images/p62.jpg"
+      ],
+      "notes": [],
+      "explanation_items": [
+        {
+          "type": "text",
+          "segments": [
+            {
+              "t": "✴️ پمفلت آموزشی اختلالات اضطرابی (روان‌پرستاری، اضطراب)\n\nسلام!",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            }
+          ]
+        }
+      ],
+      "explanation_from_admin": true,
+      "admin_diag": "admin",
+      "comment_source": "admin",
+      "comments_scanned": 1,
+      "debug": "",
+      "status": "pending"
     }
   ],
   "last_seen": {
     "quiz": 4619,
-    "visual": 58
+    "visual": 62
   },
-  "updated_at": "2026-12-24T05:00:33.512423+03:30"
+  "updated_at": "2026-12-24T14:00:18.405426+03:30"
 }
