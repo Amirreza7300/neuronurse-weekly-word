@@ -1,6 +1,6 @@
 {
-  "total_quiz": 1872,
-  "total_visual": 13,
+  "total_quiz": 1873,
+  "total_visual": 15,
   "quiz_no_answer": [
     327,
     2111
@@ -610,7 +610,10 @@
     2239,
     3334
   ],
-  "visual_no_explanation": [],
+  "visual_no_explanation": [
+    75,
+    76
+  ],
   "quiz_no_number": [
     254,
     281,
@@ -742,15 +745,16 @@
     4435,
     4603
   ],
-  "quiz_explanation_admin": 1048,
+  "quiz_explanation_admin": 1049,
   "quiz_explanation_first_person": 221,
   "visual_explanation_admin": 13,
   "visual_explanation_first_person": 0,
   "admin_diag": {
-    "admin": 1061,
+    "admin": 1062,
     "no_comments": 3,
     "first_person": 221,
-    "no_admin_found": 600
+    "no_admin_found": 600,
+    "no_replies": 2
   },
   "weeks": {
     "2024-05-31": {
@@ -1350,8 +1354,8 @@
     },
     "2026-12-25": {
       "label": "۱۴۰۵/۱۰/۰۴ تا ۱۴۰۵/۱۰/۱۱",
-      "quiz": 2,
-      "visual": 2
+      "quiz": 3,
+      "visual": 4
     }
   }
 }
