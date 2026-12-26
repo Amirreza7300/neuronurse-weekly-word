@@ -227161,7 +227161,7 @@
       "comment_source": "admin",
       "comments_scanned": 3,
       "debug": "",
-      "status": "pending"
+      "status": "final"
     },
     {
       "source": "visual",
@@ -231294,5 +231294,5 @@
     "quiz": 4641,
     "visual": 71
   },
-  "updated_at": "2026-12-25T22:15:16.474281+03:30"
+  "updated_at": "2026-12-26T04:44:49.155841+03:30"
 }
