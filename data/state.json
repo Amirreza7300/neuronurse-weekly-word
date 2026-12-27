@@ -231675,7 +231675,7 @@
       "comments_scanned": 3,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-27T01:25:56.694161+03:30"
+      "last_recheck_at": "2026-12-27T09:22:18.002032+03:30"
     },
     {
       "source": "visual",
@@ -231713,7 +231713,7 @@
       "comments_scanned": 2,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-27T01:25:57.175957+03:30"
+      "last_recheck_at": "2026-12-27T09:22:18.385040+03:30"
     },
     {
       "source": "quiz",
@@ -232003,5 +232003,5 @@
     "quiz": 4645,
     "visual": 76
   },
-  "updated_at": "2026-12-27T01:25:57.423029+03:30"
+  "updated_at": "2026-12-27T09:22:18.562754+03:30"
 }
