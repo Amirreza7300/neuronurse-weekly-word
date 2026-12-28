@@ -231675,7 +231675,7 @@
       "comments_scanned": 3,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-28T04:44:19.171187+03:30"
+      "last_recheck_at": "2026-12-28T15:09:53.896111+03:30"
     },
     {
       "source": "visual",
@@ -231713,7 +231713,7 @@
       "comments_scanned": 2,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-28T04:44:19.719199+03:30"
+      "last_recheck_at": "2026-12-28T15:09:54.387334+03:30"
     },
     {
       "source": "quiz",
@@ -232489,11 +232489,690 @@
       "debug": "",
       "status": "pending",
       "image_path": null
+    },
+    {
+      "source": "quiz",
+      "kind": "quiz",
+      "channel_msg_id": 4651,
+      "date": "2026-12-28",
+      "time_tehran": "12:12",
+      "week_key": "2026-12-25",
+      "printed_number": 1868,
+      "question": "#داخلی: بیمار 42 ساله‌ای با خستگی مفرط، افزایش وزن، یبوست، خشکی پوست و حساسیت به سرما به درمانگاه مراجعه کرده است. در آزمایش‌ها، هورمون TSH بسیار بالا و هورمون Free T4 پایین گزارش شده است. تفسیر پرستار از این یافته‌های آزمایشگاهی کدام است؟",
+      "question_segments": [
+        {
+          "t": "#داخلی: بیمار 42 ساله‌ای با خستگی مفرط، افزایش وزن، یبوست، خشکی پوست و حساسیت به سرما به درمانگاه مراجعه کرده است. در آزمایش‌ها، هورمون TSH بسیار بالا و هورمون Free T4 پایین گزارش شده است. تفسیر پرستار از این یافته‌های آزمایشگاهی کدام است؟",
+          "b": false,
+          "i": false,
+          "u": false,
+          "s": false,
+          "url": null
+        }
+      ],
+      "options": [
+        "پرکاری اولیه‌ی تیروئید | Primary Hyperthyroidism",
+        "کم‌کاری اولیه‌ی تیروئید | Primary Hypothyroidism",
+        "کم‌کاری ثانویه‌ی تیروئید | Secondary Hypothyroidism",
+        "پرکاری ثانویه‌ی تیروئید | Secondary Hyperthyroidism"
+      ],
+      "options_segments": [
+        [
+          {
+            "t": "پرکاری اولیه‌ی تیروئید | Primary Hyperthyroidism",
+            "b": false,
+            "i": false,
+            "u": false,
+            "s": false,
+            "url": null
+          }
+        ],
+        [
+          {
+            "t": "کم‌کاری اولیه‌ی تیروئید | Primary Hypothyroidism",
+            "b": false,
+            "i": false,
+            "u": false,
+            "s": false,
+            "url": null
+          }
+        ],
+        [
+          {
+            "t": "کم‌کاری ثانویه‌ی تیروئید | Secondary Hypothyroidism",
+            "b": false,
+            "i": false,
+            "u": false,
+            "s": false,
+            "url": null
+          }
+        ],
+        [
+          {
+            "t": "پرکاری ثانویه‌ی تیروئید | Secondary Hyperthyroidism",
+            "b": false,
+            "i": false,
+            "u": false,
+            "s": false,
+            "url": null
+          }
+        ]
+      ],
+      "answer_index": 2,
+      "answer_source": "poll",
+      "stem": null,
+      "contexts": [],
+      "explanation_items": [
+        {
+          "type": "text",
+          "segments": [
+            {
+              "t": "سلام\nبه اولین تست مجموعه‌ی اختلالات #تیروئیدی خوش اومدین. بریم تحلیلش کنیم:\n\nبرای تحلیل سؤال، بهتره دو مرحله‌ای جلو بریم: اول مشخص کنیم بیمار کم‌کاری داره یا پرکاری؛ بعد ببینیم منشأ اختلال توی خودِ تیروئیده (اولیه‌س) یا مشکل از مغزه (هیپوفیز) و ثانویه‌س. \n\n● ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "قسمت اول: چرا در این سوال، کم‌کاری تیروئید درسته؟",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\nبیمار علائم کلاسیک کم‌کاری تیروئید رو داره:\n• خستگی مفرط: کاهش فعالیت متابولیک بدن، باعث احساس خستگی و کاهش انرژی میشه.\n• افزایش وزن: کاهش متابولیسم پایه و گاهی احتباس مایعات می‌تونه باعث افزایش وزن بشه.\n• یبوست: کاهش حرکات دستگاه گوارش.\n• خشکی پوست: کاهش فعالیت متابولیک و تغییر عملکرد پوست.\n• حساسیت به سرما: به دلیل کاهش تولید گرما در بدن.\n\nاز طرف دیگه، آزمایش‌ها هم این تشخیص رو تأیید می‌کنن:\n• TSH بسیار بالا\nهورمون محرک تیروئید داره با مکانیسم قیدبک منفی، دهن خودشو سرویس میکنه که به تیروئید بگه آقا هورمون بساز! \n• Free T4 پایین\nتیروئید اهمیت نمیده، چون خرابه. \nهورمون T4 یکی از هورمون‌های اصلی تیروئیده. وقتی مقدارش کاهش پیدا می‌کنه، عملکرد متابولیک بدن افت می‌کنه و علائم کم‌کاری ظاهر میشن.\n\n● ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "قسمت دوم: چرا کم‌کاری توی این سوال، اولیه (Primary) هست؟",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\nاینجا باید محور هیپوتالاموس ـ هیپوفیز ـ تیروئید رو بشناسیم:\nبه‌طور طبیعی:\nهیپوتالاموس هورمون TRH ترشح می‌کنه.\n• هورمون TRH باعث تحریک هیپوفیز قدامی و ترشح TSH میشه.\n• هورمون TSH غده تیروئید رو تحریک می‌کنه تا T3 و T4 تولید کنه.\n• هورمون‌هاب T3 و T4 با مکانیسم فیدبک منفی، ترشح TRH و TSH رو تنظیم می‌کنن.\n\nحالا توی این بیمارمون چه اتفاقی افتاده؟\nفرض کنید خودِ غده تیروئید آسیب دیده و نمی‌تونه به اندازه کافی T4 تولید کنه.\nدر نتیجه:\nFree T4 کاهش پیدا می‌کنه\nهیپوفیز این کاهش رو تشخیص میده.\nبرای تحریک بیشتر تیروئید، TSH بیشتری ترشح می‌کنه.\nبنابراین TSH بالا و Free T4 پایین میشه.\nاین دقیقاً الگوی کم‌کاری اولیه تیروئید هست؛ یعنی مشکل اصلی در خود غده تیروئیده.\n\n🔺️",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " نکته مهم",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": توی کم‌کاری ثانویه، مشکل از هیپوفیزه؛ بنابراین هیپوفیز نمی‌تونه به اندازه کافی TSH تولید کنه. در نتیجه معمولاً Free T4 پایینه، اما TSH هم پایینه.",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "segments": [
+            {
+              "t": "● قسمت سوم: علت یابی!\n\nحالا که مفهوم رو یاد گرفتیم، بریم توی این درسنامه یه نکاتی بگیم که حالشو ببرید:\n\n● ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "علل شایع انواع اختلالات تیروئید",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\n",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "الف) کم‌کاری اولیه تیروئید | Primary Hypothyroidism",
+              "b": true,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\nدر این حالت، خود غده تیروئید دچار اختلال شده و نمی‌تونه هورمون کافی تولید کنه.\nعلل شایع:\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "هاشیموتو (Hashimoto's thyroiditis)",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": یکی از شایع‌ترین علل کم‌کاری تیروئید در مناطقی با دریافت ید کافی. یک بیماری خودایمنی هست که سیستم ایمنی به بافت تیروئید حمله می‌کنه.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "کمبود ید",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": چون ید برای ساخت T3 و T4 ضروریه، کمبود شدید اون باعث کاهش تولید هورمون تیروئید میشه.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "جراحی تیروئید",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": برداشتن کامل یا بخش زیادی از غده می‌تونه باعث کاهش تولید هورمون بشه.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "ید رادیواکتیو",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": درمان پرکاری تیروئید با ید رادیواکتیو ممکنه به تخریب بافت تیروئید و ایجاد کم‌کاری منجر بشه.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "داروها",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": داروهایی مثل لیتیوم و آمیودارون می‌تونن باعث کم‌کاری تیروئید بشن.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تیروئیدیت",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": بعضی التهاب‌های تیروئید ممکنه بعد از یک دوره تغییرات عملکردی، به کم‌کاری منجر بشن.\n\n",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "ب) کم‌کاری ثانویه تیروئید | Secondary Hypothyroidism",
+              "b": true,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\nدر این حالت، خودِ تیروئید ممکنه سالم باشه، اما هیپوفیز نمی‌تونه TSH کافی ترشح کنه؛ در نتیجه تیروئید به‌اندازه کافی تحریک نمیشه.\nعلل شایع:\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "تومورهای هیپوفیز",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": توده‌هایی که به بافت طبیعی هیپوفیز فشار وارد می‌کنن یا عملکردش رو مختل می‌کنن.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "جراحی هیپوفیز:",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " ممکنه به بافت ترشح‌کننده TSH آسیب وارد بشه.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "پرتودرمانی ناحیه هیپوفیز",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": می‌تونه باعث کاهش ترشح هورمون‌های هیپوفیز بشه.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "سندرم شیهان (Sheehan's syndrome)",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": نکروز هیپوفیز به دنبال خونریزی شدید زایمان و افت خون‌رسانی به هیپوفیز.\nآسیب‌های هیپوفیز یا هیپوتالاموس: بسته به محل آسیب، ممکنه ترشح TRH یا TSH مختل بشه.\n\n🔺️ ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "نکته علمی",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": اگر اختلال از هیپوتالاموس باشه، به‌طور دقیق‌تر بهش کم‌کاری ثالثیه (Tertiary Hypothyroidism) گفته میشه؛ اما توی بعضی منابع، اختلالات مرکزی رو به‌صورت کلی در گروه کم‌کاری ثانویه یا Central Hypothyroidism قرار میدن. یعنی چه هیپوفیز باشه،چه هیپوتالاموس، کلاََ میگن ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "Central",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ".\n\n",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "ج) پرکاری اولیه تیروئید | Primary Hyperthyroidism",
+              "b": true,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\nدر این حالت، خود غده تیروئید بیش از حد هورمون تولید می‌کنه.\nعلل شایع:\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "بیماری گریوز (Graves' disease)",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": شایع‌ترین علت پرکاری تیروئید در بسیاری از جمعیت‌ها. آنتی‌بادی‌های تحریک‌کننده گیرنده TSH باعث تحریک بیش از حد تیروئید میشن.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "گواتر مولتی‌ندولر سمی (Toxic Multinodular Goiter)",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": چندین ندول در تیروئید به‌صورت مستقل هورمون تولید می‌کنن.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "آدنوم سمی (Toxic Adenoma)",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": یک ندول فعال، مستقل از تنظیم طبیعی TSH، هورمون تیروئید ترشح می‌کنه.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "مصرف بیش از حد لووتیروکسین",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": اگر بیمار بیشتر از مقدار مورد نیاز هورمون تیروئید دریافت کنه، علائم تیروتوکسیکوز ایجاد میشه؛ البته این حالت پرکاری ناشی از درمانه، نه تولید بیش از حد هورمون توسط خود غده.\n\n",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "د) پرکاری ثانویه تیروئید | Secondary Hyperthyroidism",
+              "b": true,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\nدر این حالت، مشکل از هیپوفیز یا به‌ندرت از مسیر تنظیم‌کننده بالادستیِ اون –یعنی هیپوتلاموسِ عزیز– هست؛ یعنی TSH به‌صورت نامناسب بالا باقی می‌مونه و تیروئید رو بیش از حد تحریک می‌کنه.\nعلل مهم:\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "آدنوم ترشح‌کننده TSH (TSH-secreting pituitary adenoma)",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": تومور نادری در هیپوفیز که بدون توجه به فیدبک منفی، TSH ترشح می‌کنه.\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "مقاومت به هورمون تیروئید",
+              "b": true,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": ": در بعضی اختلالات ژنتیکی، بافت‌ها نسبت به هورمون تیروئید مقاومت نشون میدن و TSH ممکنه با وجود بالا بودن T4 و T3 سرکوب نشه. این وضعیت لزوماً به معنای پرکاری بالینی واقعی نیست.\n\n💛 ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "جمع‌بندی طلایی ",
+              "b": true,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "\n\nبه عنوان یک قاعده‌ی کلی، این چهار الگوی آزمایشگاهی رو به خاطر بسپارید:\n\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "کم‌کاری اولیه‌ی تیروئید",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " --> هورمون TSH↑ بالا و هورمون Free T4 ↓ پایین\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "کم‌کاری ثانویه‌ی تیروئید",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " --> هورمون TSH ↓ پایین و هورمون Free T4 ↓ پایین\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "پرکاری اولیه‌ی تیروئید",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " --> هورمون TSH ↓ پایین و هورمون Free T4 ↑ بالا\n• ",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": "پرکاری ثانویه‌ی تیروئید",
+              "b": false,
+              "i": false,
+              "u": true,
+              "s": false,
+              "url": null
+            },
+            {
+              "t": " --> هورمون TSH ↑ بالا و هورمون Free T4 ↑ بالا",
+              "b": false,
+              "i": false,
+              "u": false,
+              "s": false,
+              "url": null
+            }
+          ]
+        }
+      ],
+      "explanation_from_admin": true,
+      "admin_diag": "admin",
+      "comment_source": "admin",
+      "comments_scanned": 4,
+      "debug": "",
+      "status": "pending",
+      "image_path": null
+    },
+    {
+      "source": "visual",
+      "kind": "visual",
+      "channel_msg_id": 79,
+      "date": "2026-12-28",
+      "time_tehran": "14:30",
+      "week_key": "2026-12-25",
+      "message_ids": [
+        79
+      ],
+      "hashtags": [
+        "#پمفلت_آموزشی"
+      ],
+      "caption": "#پمفلت_آموزشی، #سطوح_پیشگیری، #بهداشت، #پیشگیری",
+      "caption_segments": [
+        {
+          "t": "#پمفلت_آموزشی، #سطوح_پیشگیری، #بهداشت، #پیشگیری",
+          "b": false,
+          "i": false,
+          "u": false,
+          "s": false,
+          "url": null
+        }
+      ],
+      "image_path": "out/images/p79.jpg",
+      "images": [
+        "out/images/p79.jpg"
+      ],
+      "notes": [],
+      "explanation_items": [],
+      "explanation_from_admin": true,
+      "admin_diag": "no_replies",
+      "comment_source": "none",
+      "comments_scanned": 3,
+      "debug": "",
+      "status": "pending",
+      "last_recheck_at": "2026-12-28T15:09:52.969982+03:30"
+    },
+    {
+      "source": "visual",
+      "kind": "visual",
+      "channel_msg_id": 81,
+      "date": "2026-12-28",
+      "time_tehran": "14:42",
+      "week_key": "2026-12-25",
+      "message_ids": [
+        81
+      ],
+      "hashtags": [
+        "#پمفلت_آموزشی"
+      ],
+      "caption": "#پمفلت_آموزشی، #فلزات_سنگین، #بهداشت، #پیشگیری",
+      "caption_segments": [
+        {
+          "t": "#پمفلت_آموزشی، #فلزات_سنگین، #بهداشت، #پیشگیری",
+          "b": false,
+          "i": false,
+          "u": false,
+          "s": false,
+          "url": null
+        }
+      ],
+      "image_path": "out/images/p81.jpg",
+      "images": [
+        "out/images/p81.jpg"
+      ],
+      "notes": [],
+      "explanation_items": [],
+      "explanation_from_admin": true,
+      "admin_diag": "no_replies",
+      "comment_source": "none",
+      "comments_scanned": 1,
+      "debug": "",
+      "status": "pending",
+      "last_recheck_at": "2026-12-28T15:09:53.439872+03:30"
     }
   ],
   "last_seen": {
-    "quiz": 4649,
-    "visual": 76
+    "quiz": 4651,
+    "visual": 81
   },
-  "updated_at": "2026-12-28T04:44:19.867144+03:30"
+  "updated_at": "2026-12-28T15:09:54.578868+03:30"
 }
