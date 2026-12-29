@@ -231675,7 +231675,7 @@
       "comments_scanned": 3,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-29T02:03:35.017606+03:30"
+      "last_recheck_at": "2026-12-29T10:45:12.197705+03:30"
     },
     {
       "source": "visual",
@@ -231713,7 +231713,7 @@
       "comments_scanned": 2,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-29T02:03:35.510033+03:30"
+      "last_recheck_at": "2026-12-29T10:45:12.751525+03:30"
     },
     {
       "source": "quiz",
@@ -233129,7 +233129,7 @@
       "comments_scanned": 3,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-29T02:03:34.118934+03:30"
+      "last_recheck_at": "2026-12-29T10:45:11.059686+03:30"
     },
     {
       "source": "visual",
@@ -233167,7 +233167,7 @@
       "comments_scanned": 1,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-29T02:03:34.563583+03:30"
+      "last_recheck_at": "2026-12-29T10:45:11.590304+03:30"
     },
     {
       "source": "quiz",
@@ -233479,7 +233479,7 @@
       "comments_scanned": 12,
       "debug": "",
       "status": "pending",
-      "last_recheck_at": "2026-12-29T02:03:33.707047+03:30"
+      "last_recheck_at": "2026-12-29T10:45:10.506488+03:30"
     },
     {
       "source": "visual",
@@ -233966,5 +233966,5 @@
     "quiz": 4653,
     "visual": 93
   },
-  "updated_at": "2026-12-29T02:03:35.727203+03:30"
+  "updated_at": "2026-12-29T10:45:12.979313+03:30"
 }
